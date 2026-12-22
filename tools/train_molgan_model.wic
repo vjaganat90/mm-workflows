@@ -15,7 +15,7 @@ inputs:
   validation_metrics: Opt(String) = "np,logp,sas,qed,novelty,dc,unique,diversity,validity" # EDAM: edam:format_2330
   num_epochs: Opt(Int) # EDAM: edam:format_2330
   save_frequency: Opt(Int) # EDAM: edam:format_2330
-  rdkit_error_logging: Opt(String) = "ON" # EDAM: edam:format_2330
+  rdkit_error_logging: String = "ON" # EDAM: edam:format_2330
 outputs:
   output_log_path: File(text/plain) = glob("{output_log_path}") # EDAM: edam:format_2330
   output_model_dir: Dir(text/plain) = glob("{output_model_dir}") # EDAM: edam:format_2330

@@ -14,7 +14,7 @@ inputs:
   output_log_path: String = "system.log" # EDAM: edam:format_2330
   output_sdf_path: String = "system.sdf" # EDAM: edam:format_3814
   num_samples: Opt(Int) = 1000 # EDAM: edam:format_2330
-  rdkit_error_logging: Opt(String) = "ON"
+  rdkit_error_logging: String = "ON"
 outputs:
   output_log_path: File(text/plain) = glob("{output_log_path}") # EDAM: edam:format_2330
   output_sdf_path: File(chem/sdf) = glob("{output_sdf_path}") # EDAM: edam:format_3814

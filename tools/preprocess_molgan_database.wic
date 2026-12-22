@@ -9,7 +9,7 @@ env:
 inputs:
   input_sdf_path: File(chem/sdf) # EDAM: edam:format_3814
   output_data_path: String = "system.pkl" # EDAM: edam:format_3653
-  rdkit_error_logging: Opt(String) = "ON" # EDAM: edam:format_2330
+  rdkit_error_logging: String = "ON" # EDAM: edam:format_2330
 outputs:
   output_data_path: File(edam/format_3653) = glob("{output_data_path}") # EDAM: edam:format_3653
   stderr: File = glob("stderr")

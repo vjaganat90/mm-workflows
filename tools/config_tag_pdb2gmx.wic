@@ -7,7 +7,7 @@ inputs:
   merge: Bool # EDAM: edam:format_2330
 container: node:22-alpine
 outputs:
-  output_config_string: String = text(stdout)
+  output_config_string: String = read(stdout)
 env:
   WATER_TYPE: '{water_type}'
   FORCEFIELD: '{forcefield}'

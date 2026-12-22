@@ -5,7 +5,7 @@ inputs:
   pdb_id: String # EDAM: edam:format_2330
   filter_json: String = "null"
 outputs:
-  output_config_string: String = text(stdout)
+  output_config_string: String = read(stdout)
 env:
   PDB_ID: '{pdb_id}'
   FILTER: '{filter_json}'
